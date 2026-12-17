@@ -19,27 +19,27 @@ window.customCards = window.customCards || [];
 const cardConfigs = [
   {
     type: 'mealie-mealplan-card',
-    name: localizeForLang('en', 'cards.name_mealplan'),
-    description: localizeForLang('en', 'cards.description_mealplan'),
+    name: localizeForLang('nb', 'cards.name_mealplan'),
+    description: localizeForLang('nb', 'cards.description_mealplan'),
     configurable: true,
     preview: true,
-    documentationURL: 'https://github.com/domodom30/mealie-card',
+    documentationURL: 'https://github.com/katla50/mealie-card',
   },
   {
     type: 'mealie-recipe-card',
-    name: localizeForLang('en', 'cards.name_recipes'),
-    description: localizeForLang('en', 'cards.description_recipes'),
+    name: localizeForLang('nb', 'cards.name_recipes'),
+    description: localizeForLang('nb', 'cards.description_recipes'),
     configurable: true,
     preview: true,
-    documentationURL: 'https://github.com/domodom30/mealie-card',
+    documentationURL: 'https://github.com/katla50/mealie-card',
   },
   {
     type: 'mealie-shopping-list-card',
-    name: localizeForLang('en', 'cards.name_shopping_list'),
-    description: localizeForLang('en', 'cards.description_shopping_list'),
+    name: localizeForLang('nb', 'cards.name_shopping_list'),
+    description: localizeForLang('nb', 'cards.description_shopping_list'),
     configurable: true,
     preview: true,
-    documentationURL: 'https://github.com/domodom30/mealie-card',
+    documentationURL: 'https://github.com/katla50/mealie-card',
   },
 ];
 
