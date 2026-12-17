@@ -1,7 +1,7 @@
 {
   "name": "mealie-card",
   "version": "4.5.0",
-  "description": "Custom Home Assistant card to display recipes and meals from a Mealie instance",
+  "description": "Egendefinert Home Assistant-kort (norsk) som viser oppskrifter og måltidsplaner fra en Mealie-instans",
   "type": "module",
   "main": "dist/mealie-card.js",
   "scripts": {
