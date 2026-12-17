@@ -7,6 +7,7 @@ node_modules/
 # MCP server config (contains sensitive tokens)
 .mcp.json
 CLAUDE.md
+AGENT.md
 
 # Claude local settings (personal overrides)
 .claude/
