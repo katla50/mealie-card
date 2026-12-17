@@ -7,6 +7,7 @@ import * as fr_ca from '../translations/fr-CA.json';
 import * as fr from '../translations/fr.json';
 import * as it from '../translations/it.json';
 import * as nl from '../translations/nl.json';
+import * as nb from '../translations/nb.json';
 import * as pl from '../translations/pl.json';
 import * as pt_br from '../translations/pt-BR.json';
 import * as pt from '../translations/pt.json';
@@ -27,6 +28,7 @@ const languages: Record<string, TranslationTree> = {
   'fr-CA': fr_ca,
   it,
   nl,
+  nb,
   pl,
   'pt-BR': pt_br,
   pt,
@@ -45,7 +47,9 @@ export const SUPPORTED_LANGUAGES = Object.keys(languages).sort();
 
 function languageChain(lang: string): string[] {
   const base = lang.split('-')[0];
-  return [...new Set([lang, base, DEFAULT_LANG])];
+  // Home Assistant reports Norwegian as `nb`; older browsers/registry entries may say `no`.
+  const aliased = base === 'no' ? 'nb' : base;
+  return [...new Set([lang, aliased, DEFAULT_LANG])];
 }
 
 export function localizeForLang(lang: string, key: string, search?: string, replace?: string): string {
